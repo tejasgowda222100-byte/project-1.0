@@ -1,4 +1,4 @@
-name: ShopKart CI Pipeline
+gname: ShopKart CI Pipeline
 
 on:
   push:
